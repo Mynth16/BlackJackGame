@@ -1,0 +1,9 @@
+/* App.css */
+
+/* Import all of Tailwind (replaces @tailwind base/components/utilities in v3) */
+@import "tailwindcss";
+
+/* Optional custom styles */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
